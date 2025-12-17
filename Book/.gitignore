@@ -1,0 +1,25 @@
+# General
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+.env*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# Node.js / Docusaurus
+node_modules/
+build/
+.docusaurus/
+.cache/
+
+# IDEs
+.vscode/
+.idea/

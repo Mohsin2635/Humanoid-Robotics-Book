@@ -1,0 +1,259 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #3a86ff; /* Vibrant blue for better UX */
+  --ifm-color-primary-dark: #2276fc;
+  --ifm-color-primary-darker: #1e6fe8;
+  --ifm-color-primary-darkest: #185db4;
+  --ifm-color-primary-light: #5094ff;
+  --ifm-color-primary-lighter: #6aa6ff;
+  --ifm-color-primary-lightest: #9dc1ff;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #4361ee; /* Beautiful indigo blue */
+  --ifm-color-primary-dark: #3a56d4;
+  --ifm-color-primary-darker: #324bb9;
+  --ifm-color-primary-darkest: #2a3f9f;
+  --ifm-color-primary-light: #5c75f0;
+  --ifm-color-primary-lighter: #758af2;
+  --ifm-color-primary-lightest: #a8b4f5;
+  --ifm-background-color: #0f172a; /* Space blue background */
+  --ifm-background-surface-color: #1e293b;
+  --ifm-font-color-base: #e2e8f0;
+  --ifm-heading-color: #f8fafc;
+  --ifm-color-content: #cbd5e1;
+  --ifm-color-content-secondary: #94a3b8;
+  --docusaurus-highlighted-code-line-bg: rgba(67, 97, 238, 0.2);
+}
+
+/* Custom styles for the robotics textbook */
+.robotics-hero {
+  background: linear-gradient(135deg, #1e3a8a, #3a0ca3, #4361ee); /* Beautiful deep blue-purple gradient */
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.robotics-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.robotics-hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* Updated feature section and cards */
+.feature-section {
+  padding: 4rem 0;
+}
+
+.feature-card {
+  background: var(--ifm-background-surface-color);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  border: 1px solid var(--ifm-toc-border-color);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.chapter-card {
+  border-left: 4px solid var(--ifm-color-primary);
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: var(--ifm-background-surface-color);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Custom styles for code blocks */
+.code-implementation {
+  background: linear-gradient(135deg, #1e293b, #0f172a); /* Matching the new dark theme */
+  color: #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.code-implementation h4 {
+  color: #68d391;
+  margin-top: 0;
+}
+
+/* Modern landing page styles */
+.hero-fullscreen {
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-fullscreen::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 70%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff9e00, #ff6b6b, #4361ee); /* Beautiful sunset gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: var(--ifm-font-color-base);
+  opacity: 0.9;
+}
+
+.slider-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.slider-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  transition: opacity 1s ease-in-out;
+}
+
+.slider-image.active {
+  opacity: 0.5;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.primary-cta {
+  background: linear-gradient(90deg, #ff6b6b, #4361ee); /* Beautiful gradient from coral to blue */
+  color: white;
+  border: 2px solid transparent;
+}
+
+.primary-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(67, 97, 238, 0.3);
+  text-decoration: none;
+  color: white;
+}
+
+.secondary-cta {
+  background: transparent;
+  color: var(--ifm-color-primary);
+  border: 2px solid var(--ifm-color-primary);
+}
+
+.secondary-cta:hover {
+  background: rgba(76, 201, 240, 0.1);
+  transform: translateY(-3px);
+  text-decoration: none;
+}
+
+/* Features section with improved dark mode */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 4rem 0;
+}
+
+.feature-item {
+  background: var(--ifm-background-surface-color);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid var(--ifm-toc-border-color);
+}
+
+.feature-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-color-primary);
+}
+
+.feature-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-heading-color);
+}
+
+.feature-description {
+  color: var(--ifm-color-content);
+  line-height: 1.6;
+}
+
+/* Footer improvements */
+.footer--dark {
+  --ifm-footer-background-color: #1e293b; /* Matching the new dark theme */
+  --ifm-footer-color: var(--ifm-color-emphasis-900);
+  --ifm-footer-link-color: var(--ifm-color-emphasis-800);
+}
