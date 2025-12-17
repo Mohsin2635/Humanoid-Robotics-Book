@@ -76,7 +76,7 @@ const config = {
             label: 'Textbook',
           },
           {
-            href: 'https://github.com/Mohsin2635/Humanoid_Robotics_Book',
+            href: 'https://github.com/Mohsin2635/Humanoid-Robotics-Book/tree/main/Book',
             label: 'GitHub',
             position: 'right',
           },
@@ -112,7 +112,7 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/Mohsin2635/Humanoid_Robotics_Book',
+                href: 'https://github.com/Mohsin2635/Humanoid-Robotics-Book/tree/main/Book',
               },
             ],
           },
